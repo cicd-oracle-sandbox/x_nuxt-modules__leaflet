@@ -1,0 +1,4 @@
+upstream: https://github.com/nuxt-modules/leaflet
+commit: bc93923339a4a02bd0e1f704cd8c2cbd762f8f85
+license: Apache-2.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
