@@ -1,0 +1,1 @@
+import{_ as e,c as o,o as t,a as c}from"./entry.5460e166.js";const n={},s=c("h1",null,"Hello Nuxt",-1),_=[s];function a(r,l){return t(),o("div",null,_)}const i=e(n,[["render",a]]);export{i as default};
